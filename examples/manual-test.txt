@@ -1,0 +1,46 @@
+Test Case: User Login Functionality
+
+Description: Verify that users can log in with valid credentials
+
+Preconditions:
+- User account exists in the system
+- User is on the login page
+
+Steps:
+1. Enter valid email address in the email field
+2. Enter valid password in the password field
+3. Click the "Login" button
+4. Wait for the page to load
+
+Expected Results:
+- User is redirected to the dashboard
+- User name is displayed in the header
+- Welcome message is shown
+
+Test Data:
+email: testuser@example.com
+password: TestPassword123
+
+Tags: @login @smoke @critical
+
+---
+
+Test Case: User Login with Invalid Credentials
+
+Description: Verify error handling for invalid login attempts
+
+Preconditions:
+- User is on the login page
+
+Steps:
+1. Enter invalid email address
+2. Enter incorrect password
+3. Click the "Login" button
+
+Expected Results:
+- Error message "Invalid email or password" is displayed
+- User remains on the login page
+- Password field is cleared
+
+Tags: @login @negative
+
